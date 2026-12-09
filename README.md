@@ -14,10 +14,17 @@ Simple menu-based command-line interface.
 A small practice project for beginners to improve their Python skills and learn more about dictionaries, functions, loops, conditional statements, and file handling.
 
 🛠️ Technologies
+
 Python 3
+
 Dictionaries
+
 File Handling
+
 Command-Line Interface (CLI)
+
 Written on: November 2022
+
 Version: 0.0.1
+
 Status: Early Development
